@@ -1,0 +1,102 @@
+{
+  "Basic Commands": {
+    "prefix": "echo",
+    "body": "{echo}${1:text}{|}",
+    "description": "Output text to console"
+  },
+  "Variable Declaration": {
+    "prefix": "int",
+    "body": "{int}#${1:name} = ${2:value}{|}",
+    "description": "Declare integer variable"
+  },
+  "String Variable": {
+    "prefix": "str",
+    "body": "{str}#${1:name} = \"${2:value}\"{|}",
+    "description": "Declare string variable"
+  },
+  "If Statement": {
+    "prefix": "if",
+    "body": "{if}${1:condition}{|}\n  ${2:// code}\n{|}",
+    "description": "If conditional statement"
+  },
+  "For Loop": {
+    "prefix": "for",
+    "body": "{for}${1:i} = 0; ${1:i} < ${2:count}; ${1:i}++{|}\n  ${3:// code}\n{|}",
+    "description": "For loop"
+  },
+  "While Loop": {
+    "prefix": "while",
+    "body": "{while}${1:condition}{|}\n  ${2:// code}\n{|}",
+    "description": "While loop"
+  },
+  "Function Definition": {
+    "prefix": "func",
+    "body": "{func}${1:name}(${2:params}){|}\n  ${3:// code}\n  {return}${4:value}{|}\n{|}",
+    "description": "Function definition"
+  },
+  "Program Header": {
+    "prefix": "prog",
+    "body": "{progname}${1:ProgramName}{|}\n\n${2:// code}",
+    "description": "Program header with name"
+  },
+  "Game Header": {
+    "prefix": "game",
+    "body": "{gamename}${1:GameName}{|}\n\n${2:// code}",
+    "description": "Game header with name"
+  },
+  "Input Command": {
+    "prefix": "input",
+    "body": "{input}#${1:variable}{|}",
+    "description": "Get input from user"
+  },
+  "Math Addition": {
+    "prefix": "add",
+    "body": "{add}${1:a} ${2:b}{|}",
+    "description": "Add two numbers"
+  },
+  "File Read": {
+    "prefix": "read",
+    "body": "{read}\"${1:filename}\"{|}",
+    "description": "Read file"
+  },
+  "File Write": {
+    "prefix": "write",
+    "body": "{write}\"${1:filename}\" ${2:data}{|}",
+    "description": "Write to file"
+  },
+  "Run Command": {
+    "prefix": "run",
+    "body": "{run}\"${1:command}\"{|}",
+    "description": "Run system command"
+  },
+  "Window Creation": {
+    "prefix": "window",
+    "body": "{window}${1:width} ${2:height} \"${3:title}\"{|}",
+    "description": "Create window"
+  },
+  "Button Creation": {
+    "prefix": "button",
+    "body": "{button}\"${1:text}\" ${2:x} ${3:y}{|}",
+    "description": "Create button"
+  },
+  "Database Query": {
+    "prefix": "select",
+    "body": "{select}${1:columns} from ${2:table}{|}",
+    "description": "SQL SELECT query"
+  },
+  "HTTP Request": {
+    "prefix": "http",
+    "body": "{http}${1:GET|POST} \"${2:url}\"{|}",
+    "description": "HTTP request"
+  },
+  "Thread Creation": {
+    "prefix": "thread",
+    "body": "{thread}${1:function}{|}",
+    "description": "Create thread"
+  },
+  "Error Handling": {
+    "prefix": "try",
+    "body": "{try}{|}\n  ${1:// code}\n{|}{catch}${2:error}{|}\n  ${3:// handle error}\n{|}",
+    "description": "Try-catch block"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Aero",
+  "scopeName": "source.aero",
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#commands"
+    },
+    {
+      "include": "#variables"
+    },
+    {
+      "include": "#numbers"
+    },
+    {
+      "include": "#braces"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [{
+        "name": "comment.line.double-slash.aero",
+        "match": "//.*$"
+      }, {
+        "name": "comment.block.aero",
+        "begin": "/\\*",
+        "end": "\\*/"
+      }]
+    },
+    "strings": {
+      "patterns": [{
+        "name": "string.quoted.double.aero",
+        "begin": "\"",
+        "end": "\"",
+        "patterns": [{
+          "name": "constant.character.escape.aero",
+          "match": "\\\\."
+        }]
+      }]
+    },
+    "commands": {
+      "patterns": [{
+        "name": "keyword.control.aero",
+        "match": "\\{(echo|print|input|clear|pause|exit|cls|type|println|error|warning|info|debug|trace|assert)\\}"
+      }, {
+        "name": "storage.type.aero",
+        "match": "\\{(int|str|float|bool|array|dict|set|null|const|global|local|static|var|let)\\}"
+      }, {
+        "name": "support.function.aero",
+        "match": "\\{(add|sub|mul|div|mod|pow|sqrt|sin|cos|tan|abs|round|floor|ceil|log|exp|random|pi|e)\\}"
+      }, {
+        "name": "keyword.control.conditional.aero",
+        "match": "\\{(if|else|elif|switch|case|default|and|or|not|eq|neq|gt|lt|gte|lte|xor|nand|nor)\\}"
+      }, {
+        "name": "keyword.control.loop.aero",
+        "match": "\\{(for|while|dowhile|foreach|break|continue|loop|repeat|iterate|range)\\}"
+      }]
+    },
+    "variables": {
+      "patterns": [{
+        "name": "variable.other.aero",
+        "match": "#[a-zA-Z_][a-zA-Z0-9_]*"
+      }]
+    },
+    "numbers": {
+      "patterns": [{
+        "name": "constant.numeric.integer.aero",
+        "match": "\\b\\d+\\b"
+      }, {
+        "name": "constant.numeric.float.aero",
+        "match": "\\b\\d+\\.\\d+\\b"
+      }]
+    },
+    "braces": {
+      "patterns": [{
+        "name": "punctuation.definition.block.begin.aero",
+        "match": "\\{"
+      }, {
+        "name": "punctuation.definition.block.end.aero",
+        "match": "\\{\\|\\}"
+      }]
+    }
+  }
+}

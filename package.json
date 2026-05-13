@@ -1,0 +1,46 @@
+{ 
+  "name": "aerolang", 
+  "displayName": "Aero Language Support", 
+  "description": "Official support for Aero programming language with 2000+ commands", 
+  "version": "2.0.0", 
+  "publisher": "AeroLang", 
+  "engines": { 
+    "vscode": "^1.60.0" 
+  }, 
+  "categories": [ 
+    "Programming Languages", 
+    "Snippets" 
+  ], 
+  "icon": "icon.svg", 
+  "keywords": [ 
+    "aero", 
+    "aerolang", 
+    "assembly", 
+    "low-level", 
+    "game-development" 
+  ], 
+  "repository": { 
+    "type": "git", 
+    "url": "https://github.com/aerolang/aerolang-vscode" 
+  }, 
+  "contributes": { 
+    "languages": [{ 
+      "id": "aero", 
+      "aliases": ["Aero", "aerolang"], 
+      "extensions": [".aer"], 
+      "configuration": "./language-configuration.json" 
+    }], 
+    "grammars": [{ 
+      "language": "aero", 
+      "scopeName": "source.aero", 
+      "path": "./syntaxes/aero.tmLanguage.json" 
+    }], 
+    "snippets": [{ 
+      "language": "aero", 
+      "path": "./snippets/aero.json" 
+    }] 
+  }, 
+  "activationEvents": [ 
+    "onLanguage:aero" 
+  ] 
+} 
